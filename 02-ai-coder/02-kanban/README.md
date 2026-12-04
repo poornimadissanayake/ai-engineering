@@ -101,3 +101,29 @@ fewer of them. Either way, the round cap puts a ceiling on a single request.
 Column editing from the UI, keyboard moves for cards, streaming replies, and an undo for the
 assistant's last change. The build plan and what's ticked off is in [PLAN.md](PLAN.md);
 [AGENTS.md](AGENTS.md) is the context file I give coding agents working on it.
+
+## Working on it with Claude Code (AI Coder weeks 12–13)
+
+The folder is set up for Claude Code as well as for any agent that reads `AGENTS.md`:
+
+| File | What it is for |
+|---|---|
+| [`CLAUDE.md`](CLAUDE.md) | Imports `AGENTS.md`, then adds my workflow rules: plan first, tests after every change, commit at green |
+| [`.mcp.json`](.mcp.json) | Project MCP server: Context7, so library docs come from the source rather than the model's memory |
+| [`.claude/skills/add-board-action/`](.claude/skills/add-board-action/SKILL.md) | A skill: the checklist for adding a board operation end to end (service → route → tool → tests → README) |
+| [`ralph/`](ralph/) | A Ralph loop: one task prompt (card due dates) run by a fresh Claude Code session per iteration until it reports `DONE` |
+
+Opening Claude Code in this folder picks up all of the first three. Claude Code asks before
+enabling the project MCP server the first time.
+
+The Ralph loop runs unattended with permissions bypassed, so it belongs on a branch inside a
+sandbox or container:
+
+```bash
+git switch -c ralph/due-dates
+MAX_ITERATIONS=10 ./ralph/loop.sh
+```
+
+Skills versus MCP, the way the course frames it: the skill is instructions the agent loads
+when the task matches, cheap and local; Context7 is a live tool that fetches something the
+agent cannot know. Same project, both kinds.
