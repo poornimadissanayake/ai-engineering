@@ -99,25 +99,25 @@ _Course week 1, day 5_
 
 _Course week 2, day 1_
 
-- [ ] Welcome to Pro Week: From Vibe Coding to Vibe Engineering · 9m
-- [ ] The Rise of Claude Code: History, Setup & Installation in VS Code · 12m
-- [ ] Getting Started with Claude Code CLI: Init, Context & Testing · 11m
-- [ ] Claude Code Review: Fixing Hallucinations & Refactoring Code · 15m
-- [ ] OpenCode: Use Free Models Like GLM 4.7 as a Claude Code Alternative · 11m
-- [ ] AMP Code, OpenCode & Claude Code with OpenRouter and Ollama · 14m
+- [x] Welcome to Pro Week: From Vibe Coding to Vibe Engineering · 9m
+- [x] The Rise of Claude Code: History, Setup & Installation in VS Code · 12m
+- [x] Getting Started with Claude Code CLI: Init, Context & Testing · 11m
+- [x] Claude Code Review: Fixing Hallucinations & Refactoring Code · 15m
+- [x] OpenCode: Use Free Models Like GLM 4.7 as a Claude Code Alternative · 11m
+- [x] AMP Code, OpenCode & Claude Code with OpenRouter and Ollama · 14m
 
 _Course week 2, day 2_
 
-- [ ] Claude Code Commands, Shortcuts & Configuration Deep Dive · 12m
-- [ ] Sessions, Checkpoints & Git: Managing Your Claude Code Workflow · 10m
-- [ ] Claude Code Checkpoints, Rewind, and YOLO Mode Explained · 7m
-- [ ] Claude Code YOLO Mode: Bypass Permissions for Autonomous Coding · 7m
-- [ ] Ralph Loops in Claude Code: Autonomous Agent Coding on Autopilot · 12m
+- [x] Claude Code Commands, Shortcuts & Configuration Deep Dive · 12m
+- [x] Sessions, Checkpoints & Git: Managing Your Claude Code Workflow · 10m
+- [x] Claude Code Checkpoints, Rewind, and YOLO Mode Explained · 7m
+- [x] Claude Code YOLO Mode: Bypass Permissions for Autonomous Coding · 7m
+- [x] Ralph Loops in Claude Code: Autonomous Agent Coding on Autopilot · 12m
 
 **Build**
 
-- [ ] Claude Code on the Kanban repo: `/init`, a review pass, checkpoints and rewind
-- [ ] One Ralph loop on a small Kanban feature
+- [x] Kanban [`CLAUDE.md`](02-kanban/CLAUDE.md) and a Ralph loop setup — [`02-kanban/ralph/`](02-kanban/ralph/)
+- [ ] Run the Ralph loop on a branch in a sandbox until it reports `DONE`
 
 ## Week 13 · Nov 23–27 · Vibe engineering · MCP, skills, plugins
 
@@ -127,17 +127,18 @@ _Course week 2, day 2_
 
 _Course week 2, day 3_
 
-- [ ] MCP, Skills & Plugins: The Big Three Building Blocks of Claude Code · 10m
-- [ ] MCP Servers Explained: Hosts, Clients, and Discovery for Claude Code · 13m
-- [ ] Adding MCP Servers to Claude Code: Context7 & Polygon IO · 12m
-- [ ] Skills vs MCP: Claude Code's Simpler Way to Add Abilities · 13m
-- [ ] Skills Marketplaces: Installing Agent Browser in Claude Code · 13m
-- [ ] Claude Code Plugins: Marketplace, Installation & Best Practices · 9m
-- [ ] MCP vs Skills vs Plugins: Choosing the Right Claude Code Setup · 9m
+- [x] MCP, Skills & Plugins: The Big Three Building Blocks of Claude Code · 10m
+- [x] MCP Servers Explained: Hosts, Clients, and Discovery for Claude Code · 13m
+- [x] Adding MCP Servers to Claude Code: Context7 & Polygon IO · 12m
+- [x] Skills vs MCP: Claude Code's Simpler Way to Add Abilities · 13m
+- [x] Skills Marketplaces: Installing Agent Browser in Claude Code · 13m
+- [x] Claude Code Plugins: Marketplace, Installation & Best Practices · 9m
+- [x] MCP vs Skills vs Plugins: Choosing the Right Claude Code Setup · 9m
 
 **Build**
 
-- [ ] Add an MCP server (Context7) and one skill to the Kanban project
+- [x] Context7 MCP server — [`02-kanban/.mcp.json`](02-kanban/.mcp.json) — and the [`add-board-action`](02-kanban/.claude/skills/add-board-action/SKILL.md) skill
+- [ ] Use both in a Claude Code session on the Kanban repo
 
 ## Week 14 · Nov 30–Dec 4 · Vibe engineering · Jira to PR
 

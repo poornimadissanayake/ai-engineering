@@ -17,6 +17,18 @@ Template:
 
 ---
 
+## Week 13 — 23–27 Nov 2026 · AI Coder · Week 2, days 1–3
+
+**Hours:** 2.5
+**Covered:** Claude Code CLI — setup, `/init`, review and refactoring, OpenCode and Amp as
+alternatives, commands, sessions, checkpoints and rewind, YOLO mode, Ralph loops; then MCP vs
+skills vs plugins, adding MCP servers (Context7), skills marketplaces, plugins
+**Built:** on the Kanban project — `CLAUDE.md`, Context7 in `.mcp.json`, an `add-board-action`
+skill, and a Ralph loop setup for card due dates (`02-ai-coder/02-kanban/`)
+**Watched at speed:**
+**Takeaway for work:**
+**Stuck on:**
+
 ## Catch-up — 16–20 Nov 2026 · AI Builder weeks 1–8 · AI Coder weeks 9–11
 
 **Hours:**

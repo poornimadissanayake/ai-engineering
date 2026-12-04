@@ -40,8 +40,8 @@ Legend: ⚪ not started · 🔵 in progress · 🟡 built, still to run end to e
 
 | Phase | Course | Hours | Weeks | Status |
 |---|---|---:|---|---|
-| 1 | [AI Builder](https://www.udemy.com/course/ai-builder-with-n8n-create-agents-voice-agents/) — n8n, voice agents, MCP | 14.3 | 1–8 | 🟡 Built — lectures and live runs to finish |
-| 2 | [AI Coder](https://www.udemy.com/course/ai-coder-from-vibe-coder-to-agentic-engineer/) — Claude Code, sub-agents, swarms | 16.3 | 9–16 | 🔵 In progress — week 12 |
+| 1 | [AI Builder](https://www.udemy.com/course/ai-builder-with-n8n-create-agents-voice-agents/) — n8n, voice agents, MCP | 14.3 | 1–8 | 🟡 Lectures done — live runs to finish |
+| 2 | [AI Coder](https://www.udemy.com/course/ai-coder-from-vibe-coder-to-agentic-engineer/) — Claude Code, sub-agents, swarms | 16.3 | 9–16 | 🔵 In progress — week 14 |
 | 3 | [AI Leader](https://www.udemy.com/course/executive-briefing-generative-ai-and-large-language-models-llm/) — strategy, roadmaps | 3.8 | 17–18 | ⚪ Not started |
 | 4 | [Core Track](https://www.udemy.com/course/llm-engineering-master-ai-and-large-language-models/) — LLMs, RAG, LangChain, fine-tuning | 33.5 | 19–35 | ⚪ Not started |
 | 5 | [Agentic Track](https://www.udemy.com/course/the-complete-agentic-ai-engineering-course/) — agent loops, CrewAI, LangGraph, MCP | 21.0 | 36–46 | ⚪ Not started |

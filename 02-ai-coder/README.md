@@ -32,9 +32,9 @@ Curriculum course 2. Agentic coding as a professional discipline, in three cours
 | 9 | Oct 26–30 | Week 1, days 1–2 — coding agents, how LLMs work, context engineering, `AGENTS.md` | [`AGENTS.md`](../AGENTS.md) for this repo | 🟡 |
 | 10 | Nov 2–6 | Week 1, days 3–4 — Kanban zero-shot in four IDE agents, OpenRouter, Next.js site | Digital twin — Project 1 | 🟡 |
 | 11 | Nov 9–13 | Week 1, day 5 — web apps 101, FastAPI + Docker, plan → scaffold → build | Kanban — Project 2 | 🟡 |
-| 12 | Nov 16–20 | Week 2, days 1–2 — Claude Code CLI, review, OpenCode, checkpoints, Ralph loops | | 🔵 |
-| 13 | Nov 23–27 | Week 2, day 3 — MCP, skills, plugins | | ⚪ |
-| 14 | Nov 30–Dec 4 | Week 2, days 4–5 — Jira → PR, `CLAUDE.md`, custom skills | Legal assistant — Project 3 | ⚪ |
+| 12 | Nov 16–20 | Week 2, days 1–2 — Claude Code CLI, review, OpenCode, checkpoints, Ralph loops | Kanban `CLAUDE.md` + Ralph loop setup | 🟡 |
+| 13 | Nov 23–27 | Week 2, day 3 — MCP, skills, plugins | Context7 MCP + `add-board-action` skill on the Kanban project | 🟡 |
+| 14 | Nov 30–Dec 4 | Week 2, days 4–5 — Jira → PR, `CLAUDE.md`, custom skills | Legal assistant — Project 3 | 🔵 |
 | 15 | Dec 7–11 | Week 3, days 1–3 — slash commands, sub-agents, hooks, sandboxes, Agent SDK | | ⚪ |
 | 16 | Dec 14–18 | Week 3, days 4–5 — agent teams, GSD, Gas Town, capstone | Trading workstation — Project 4 + certificate | ⚪ |
 
