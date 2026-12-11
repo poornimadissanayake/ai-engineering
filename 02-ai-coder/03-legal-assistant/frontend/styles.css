@@ -1,0 +1,154 @@
+:root {
+  --bg: #f4f5f7;
+  --surface: #ffffff;
+  --text: #172b4d;
+  --muted: #5e6c84;
+  --border: #d0d4db;
+  --accent: #2f6fdb;
+  --accent-text: #ffffff;
+  --danger: #c9372c;
+  --warn-bg: #fff4d6;
+  --warn-border: #e2b203;
+  --ok: #1f845a;
+  --paper: #fffdf8;
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1d2125;
+    --surface: #2c333a;
+    --text: #dee4ea;
+    --muted: #9fadbc;
+    --border: #3b444c;
+    --accent: #579dff;
+    --accent-text: #1d2125;
+    --danger: #f87168;
+    --warn-bg: #3d3420;
+    --warn-border: #b38600;
+    --ok: #4bce97;
+    --paper: #22272b;
+    color-scheme: dark;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font: 15px/1.4 system-ui, -apple-system, "Segoe UI", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+button, input, textarea, select { font: inherit; color: inherit; }
+
+.topbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 1rem;
+  padding: 0.75rem 1rem;
+}
+.topbar h1 { margin: 0; font-size: 1.25rem; }
+.disclaimer { font-weight: 600; color: var(--danger); }
+.model-status { color: var(--muted); font-size: 0.9rem; }
+
+.layout {
+  display: grid;
+  grid-template-columns: minmax(320px, 420px) minmax(0, 1fr);
+  gap: 1rem;
+  padding: 0 1rem 1rem;
+  align-items: start;
+}
+@media (max-width: 860px) {
+  .layout { grid-template-columns: 1fr; }
+}
+
+.panel {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 1rem;
+}
+.panel-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 0.5rem;
+}
+.panel-head h2 { margin: 0; font-size: 1.05rem; }
+
+fieldset {
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  margin: 0 0 0.75rem;
+  padding: 0.5rem 0.75rem 0.25rem;
+}
+legend { font-weight: 600; padding: 0 0.25rem; }
+
+label { display: block; margin-bottom: 0.5rem; font-size: 0.9rem; color: var(--muted); }
+label > input:not([type="checkbox"]):not([type="radio"]), label > textarea, label > select {
+  display: block;
+  width: 100%;
+  margin-top: 0.2rem;
+  padding: 0.4rem 0.5rem;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  background: var(--bg);
+}
+label.inline { display: flex; align-items: center; gap: 0.4rem; color: var(--text); }
+.row { display: flex; gap: 0.75rem; flex-wrap: wrap; }
+.row > label { flex: 1 1 8rem; }
+.row > label.narrow { flex: 0 0 5.5rem; }
+.radios { margin-bottom: 0.25rem; }
+
+input:invalid:not(:placeholder-shown) { border-color: var(--danger); }
+
+button {
+  border: 1px solid var(--border);
+  background: var(--surface);
+  border-radius: 4px;
+  padding: 0.45rem 0.9rem;
+  cursor: pointer;
+}
+button:disabled { opacity: 0.5; cursor: not-allowed; }
+button.primary { background: var(--accent); color: var(--accent-text); border-color: var(--accent); }
+button.link { border: none; background: none; color: var(--accent); padding: 0; }
+
+.actions { display: flex; gap: 0.5rem; align-items: center; margin-top: 0.75rem; flex-wrap: wrap; }
+.spacer { flex: 1; }
+
+.error { color: var(--danger); min-height: 1.2em; margin: 0.25rem 0; white-space: pre-line; }
+.ok { color: var(--ok); margin: 0.25rem 0 0.5rem; }
+
+.tabs { display: flex; gap: 0.25rem; }
+.tabs button[aria-selected="true"] { background: var(--accent); color: var(--accent-text); border-color: var(--accent); }
+
+.warnings {
+  background: var(--warn-bg);
+  border: 1px solid var(--warn-border);
+  border-radius: 6px;
+  padding: 0.5rem 0.75rem;
+  margin-bottom: 0.75rem;
+}
+.warnings h3 { margin: 0 0 0.25rem; font-size: 0.95rem; }
+.warnings ul { margin: 0; padding-left: 1.2rem; }
+
+.preview, .editor {
+  width: 100%;
+  min-height: 60vh;
+  background: var(--paper);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 1.25rem 1.5rem;
+  font: 15px/1.55 Georgia, "Times New Roman", serif;
+}
+.editor { resize: vertical; }
+.preview p { margin: 0 0 0.6rem; }
+.preview .title { text-align: center; font-size: 1.2rem; font-weight: 700; letter-spacing: 0.04em; }
+.preview .heading { font-weight: 700; margin-top: 1rem; }
+.preview .empty { color: var(--muted); font-family: system-ui, sans-serif; }
+
+.footer { padding: 0.5rem 1rem 1.5rem; color: var(--muted); font-size: 0.85rem; text-align: center; }
