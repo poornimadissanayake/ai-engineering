@@ -17,6 +17,28 @@ Template:
 
 ---
 
+## Week 15 — 7–11 Dec 2026 · AI Coder · Week 2, day 5
+
+**Hours:** 2.0
+**Covered:** building a SaaS product with Claude Code — `claude.md` and custom skills, a Jira V1
+backlog, building features ticket by ticket with FastAPI, testing the legal document generator
+with Cerebras, final PR merge and demo
+**Built:** Project 3 — SaaS legal assistant: consulting agreement drafts with a fact check and PDF
+download (`02-ai-coder/03-legal-assistant/`)
+**Watched at speed:**
+**Takeaway for work:**
+**Stuck on:**
+
+## Week 14 — 30 Nov–4 Dec 2026 · AI Coder · Week 2, day 4
+
+**Hours:** 2.0
+**Covered:** Claude Code with Jira and GitHub MCP servers and the feature-dev plugin; Jira issue →
+pull request; a full Next.js app built from a ticket; a disciplined debugging approach
+**Built:** the V1 backlog for the legal assistant, written as tickets (`03-legal-assistant/TICKETS.md`)
+**Watched at speed:**
+**Takeaway for work:**
+**Stuck on:**
+
 ## Week 13 — 23–27 Nov 2026 · AI Coder · Week 2, days 1–3
 
 **Hours:** 2.5

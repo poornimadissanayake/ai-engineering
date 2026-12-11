@@ -20,7 +20,7 @@ Curriculum course 2. Agentic coding as a professional discipline, in three cours
 |---:|---|---:|---|---|
 | 1 | Personal website with an AI digital twin | 10 | [`01-digital-twin/`](01-digital-twin/) | 🟡 |
 | 2 | Kanban board you can chat with | 11 | [`02-kanban/`](02-kanban/) | 🟡 |
-| 3 | SaaS legal assistant with PDF download | 14 | — | ⚪ |
+| 3 | SaaS legal assistant with PDF download | 14 | [`03-legal-assistant/`](03-legal-assistant/) | 🟡 |
 | 4 | Trading workstation capstone | 16 | — | ⚪ |
 
 🟡 built and tests passing locally; still to run with my own API key and deploy.
@@ -34,9 +34,9 @@ Curriculum course 2. Agentic coding as a professional discipline, in three cours
 | 11 | Nov 9–13 | Week 1, day 5 — web apps 101, FastAPI + Docker, plan → scaffold → build | Kanban — Project 2 | 🟡 |
 | 12 | Nov 16–20 | Week 2, days 1–2 — Claude Code CLI, review, OpenCode, checkpoints, Ralph loops | Kanban `CLAUDE.md` + Ralph loop setup | 🟡 |
 | 13 | Nov 23–27 | Week 2, day 3 — MCP, skills, plugins | Context7 MCP + `add-board-action` skill on the Kanban project | 🟡 |
-| 14 | Nov 30–Dec 4 | Week 2, days 4–5 — Jira → PR, `CLAUDE.md`, custom skills | Legal assistant — Project 3 | 🔵 |
-| 15 | Dec 7–11 | Week 3, days 1–3 — slash commands, sub-agents, hooks, sandboxes, Agent SDK | | ⚪ |
+| 14 | Nov 30–Dec 4 | Week 2, days 4–5 — Jira → PR, `CLAUDE.md`, custom skills | Legal assistant — Project 3 | 🟡 |
+| 15 | Dec 7–11 | Week 3, days 1–3 — slash commands, sub-agents, hooks, sandboxes, Agent SDK | | 🔵 |
 | 16 | Dec 14–18 | Week 3, days 4–5 — agent teams, GSD, Gas Town, capstone | Trading workstation — Project 4 + certificate | ⚪ |
 
-Week 15 is the heavy one (about 3 hours of video). If it slips, it runs into the holiday buffer
-rather than pushing AI Leader back.
+Week 14's lectures took me two study weeks (Nov 30 and Dec 7), so week 15 starts a week late and
+runs into the holiday buffer rather than pushing AI Leader back.

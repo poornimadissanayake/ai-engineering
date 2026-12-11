@@ -19,7 +19,7 @@ Each row is a project I build, not a lecture.
 | GTM multi-agent system | Builder 3 | Finds leads via MCP, enriches them into Pipedrive, books demos | [`01-ai-builder/03-amplify/`](01-ai-builder/03-amplify/) | 🟡 |
 | Digital twin website | Coder 1 | Next.js personal site with a chat that answers as me, via OpenRouter | [`02-ai-coder/01-digital-twin/`](02-ai-coder/01-digital-twin/) | 🟡 |
 | Kanban you can chat with | Coder 2 | FastAPI + SQLite board; an assistant moves cards through tool calls | [`02-ai-coder/02-kanban/`](02-ai-coder/02-kanban/) | 🟡 |
-| Legal assistant SaaS | Coder 3 | Drafts consulting agreements, PDF download, built ticket by ticket | — | ⚪ |
+| Legal assistant SaaS | Coder 3 | Drafts consulting agreements, PDF download, built ticket by ticket | [`02-ai-coder/03-legal-assistant/`](02-ai-coder/03-legal-assistant/) | 🟡 |
 | Trading workstation | Coder 4 | Capstone: live market data, virtual trades, AI assistant | — | ⚪ |
 | Website summarizer | Core 1 | Fetches a page, summarizes it via Chat Completions | [`04-llm-engineering/01-first-llm-product/`](04-llm-engineering/01-first-llm-product/) | ⚪ |
 | Multimodal chatbot | Core 2 | Gradio customer-service / multimodal agent | [`04-llm-engineering/02-multimodal-chatbot/`](04-llm-engineering/02-multimodal-chatbot/) | ⚪ |
@@ -41,7 +41,7 @@ Legend: ⚪ not started · 🔵 in progress · 🟡 built, still to run end to e
 | Phase | Course | Hours | Weeks | Status |
 |---|---|---:|---|---|
 | 1 | [AI Builder](https://www.udemy.com/course/ai-builder-with-n8n-create-agents-voice-agents/) — n8n, voice agents, MCP | 14.3 | 1–8 | 🟡 Lectures done — live runs to finish |
-| 2 | [AI Coder](https://www.udemy.com/course/ai-coder-from-vibe-coder-to-agentic-engineer/) — Claude Code, sub-agents, swarms | 16.3 | 9–16 | 🔵 In progress — week 14 |
+| 2 | [AI Coder](https://www.udemy.com/course/ai-coder-from-vibe-coder-to-agentic-engineer/) — Claude Code, sub-agents, swarms | 16.3 | 9–16 | 🔵 In progress — week 15 |
 | 3 | [AI Leader](https://www.udemy.com/course/executive-briefing-generative-ai-and-large-language-models-llm/) — strategy, roadmaps | 3.8 | 17–18 | ⚪ Not started |
 | 4 | [Core Track](https://www.udemy.com/course/llm-engineering-master-ai-and-large-language-models/) — LLMs, RAG, LangChain, fine-tuning | 33.5 | 19–35 | ⚪ Not started |
 | 5 | [Agentic Track](https://www.udemy.com/course/the-complete-agentic-ai-engineering-course/) — agent loops, CrewAI, LangGraph, MCP | 21.0 | 36–46 | ⚪ Not started |

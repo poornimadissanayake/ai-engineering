@@ -148,25 +148,26 @@ _Course week 2, day 3_
 
 _Course week 2, day 4_
 
-- [ ] Building with Claude Code, Jira, MCP & Plugins Workflow · 11m
-- [ ] Connecting Claude Code to Jira MCP Server & GitHub Repository · 10m
-- [ ] Setting Up GitHub MCP Server & Featured Dev Plugin in Claude Code · 12m
-- [ ] Claude Code Autonomy: From Jira Issue to PR via MCP Server · 11m
-- [ ] Claude Code Builds a Full Next.js App from a Jira Ticket · 11m
-- [ ] Debugging Strategies for Claude Code: A Disciplined Approach · 12m
+- [x] Building with Claude Code, Jira, MCP & Plugins Workflow · 11m
+- [x] Connecting Claude Code to Jira MCP Server & GitHub Repository · 10m
+- [x] Setting Up GitHub MCP Server & Featured Dev Plugin in Claude Code · 12m
+- [x] Claude Code Autonomy: From Jira Issue to PR via MCP Server · 11m
+- [x] Claude Code Builds a Full Next.js App from a Jira Ticket · 11m
+- [x] Debugging Strategies for Claude Code: A Disciplined Approach · 12m
 
 _Course week 2, day 5_
 
-- [ ] Building a SaaS Platform: Claude Code Skills & Claude.md Setup · 11m
-- [ ] Writing claude.md and Creating Custom Skills for Cerebras · 11m
-- [ ] Setting Up Jira Tickets for Claude Code to Build Our V1 Product · 8m
-- [ ] Building Features with Claude Code, Jira, and FastAPI · 13m
-- [ ] Testing the AI Legal Doc Generator with Cerebras and Claude Code · 11m
-- [ ] Final PR Merge, Full SaaS Demo & Week 2 Victory in Claude Code · 14m
+- [x] Building a SaaS Platform: Claude Code Skills & Claude.md Setup · 11m
+- [x] Writing claude.md and Creating Custom Skills for Cerebras · 11m
+- [x] Setting Up Jira Tickets for Claude Code to Build Our V1 Product · 8m
+- [x] Building Features with Claude Code, Jira, and FastAPI · 13m
+- [x] Testing the AI Legal Doc Generator with Cerebras and Claude Code · 11m
+- [x] Final PR Merge, Full SaaS Demo & Week 2 Victory in Claude Code · 14m
 
 **Build**
 
-- [ ] **Project 3 — SaaS legal assistant** with PDF download, built ticket by ticket
+- [x] **Project 3 — SaaS legal assistant** with PDF download, built ticket by ticket — [`03-legal-assistant/`](03-legal-assistant/)
+- [ ] Run it with my own Cerebras or OpenRouter key and download a real draft
 
 ## Week 15 · Dec 7–11 · Expert · sub-agents, hooks, sandboxes
 
